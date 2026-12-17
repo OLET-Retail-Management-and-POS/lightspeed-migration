@@ -2,7 +2,7 @@
   <a href="https://getolet.com/tools/lightspeed-export-viewer/"><img src=".github/assets/olet-icon.png" width="72" height="72" alt="OLET - retail management and POS"></a>
 </p>
 
-<h1 align="left">Lightspeed Export Viewer</h1>
+<h1 align="left">Lightspeed Migration Tool</h1>
 
 <p align="left">
   <strong>Save your Lightspeed sales history before you leave.</strong><br>
@@ -77,10 +77,10 @@ Export your sales, products and customers, add the files to the tool and downloa
 One export holds up to 10,000 sales. Export one period at a time and add all the files.
 
 **Is there a free tool to open Lightspeed export files?**<br>
-Yes. This viewer is free with no sign-up. It reads the CSV files Lightspeed exports and builds one file you can search by receipt, customer or product.
+Yes. This tool is free with no sign-up. It reads the CSV files Lightspeed exports and builds one file you can search by receipt, customer or product.
 
 **Can I open my Lightspeed sales history in Excel?**<br>
-Yes. The export is a CSV file, which Excel opens. The viewer also gives you a zip of clean CSV files.
+Yes. The export is a CSV file, which Excel opens. The tool also gives you a zip of clean CSV files.
 
 **Are my files uploaded?**<br>
 No. The tool reads your files in your browser and builds the archive on your computer.
