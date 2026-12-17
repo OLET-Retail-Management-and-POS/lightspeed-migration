@@ -1,29 +1,30 @@
-<p align="center">
-  <a href="https://getolet.com/tools/lightspeed-export-viewer/"><img src=".github/assets/olet-icon.png" width="72" height="72" alt="OLET"></a>
+<p align="left">
+  <a href="https://getolet.com/tools/lightspeed-export-viewer/"><img src=".github/assets/olet-icon.png" width="72" height="72" alt="OLET - retail management and POS"></a>
 </p>
 
-<h1 align="center">Lightspeed Export Viewer</h1>
+<h1 align="left">Lightspeed Export Viewer</h1>
 
-<p align="center">
+<p align="left">
   <strong>Save your Lightspeed sales history before you leave.</strong><br>
   Turn your Lightspeed Retail X-Series (formerly Vend) exports into one file you can search offline. Free, no sign-up.
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://getolet.com/tools/lightspeed-export-viewer/">Use it online</a> ·
   <a href="#download">Download</a> ·
   <a href="https://getolet.com/tools/lightspeed-export-viewer/sample.html">See a sample</a> ·
   <a href="#how-to-export-from-lightspeed">How to export</a> ·
+  <a href="https://youtu.be/LiGlIbYMvRU">Watch the video</a> ·
   <a href="https://getolet.com/">Made by OLET</a>
 </p>
-
-<p align="center">
+<br>
+<p align="left">
   <img src=".github/assets/sample-archive.png" width="900" alt="The sales overview of a finished archive for a made-up store: net sales, transactions, average sale, units sold, discounts and sales left out of totals.">
 </p>
 
 ## Why use it
 
-You are switching to another POS, closing the store, or keeping records for your accountant. Do it before you cancel, while you still have your Lightspeed login.
+You are switching to another POS, closing the store, or want an easy dashboard for your store. Do it before you cancel, while you still have your Lightspeed login.
 
 What you get: one file that opens in a web browser, offline, plus a zip of clean CSV files.
 
@@ -31,9 +32,12 @@ What you get: one file that opens in a web browser, offline, plus a zip of clean
 - See a sales overview, products, inventory, customers and returns. Some need the products or customers file.
 - Hand your accountant the zip of clean CSV files: sales, items, payments and more.
 
-Your files are not uploaded. The tool reads them in your browser and builds the archive on your computer.
+The tool reads the files in your browser and builds the archive on your computer.
 
 ## How to export from Lightspeed
+
+[<img src="https://i.ytimg.com/vi/LiGlIbYMvRU/maxresdefault.jpg" width="480" alt="Video: Leaving Lightspeed? Export your data into a free store dashboard (2 minutes)">](https://youtu.be/LiGlIbYMvRU)<br>
+**Video (2 min):** export from Lightspeed, drop the files in, search your history.
 
 | Data | Where in Lightspeed X-Series | Needed? |
 | --- | --- | --- |
